@@ -1,0 +1,109 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiences | Discover East Africa</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'Css/style.css' %}">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header>
+    <nav class="container d-flex justify-content-between align-items-center py-3">
+        <h1>Discover East Africa</h1>
+        <ul class="nav">
+            <li class="nav-item"><a href="{% url 'index' %}" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="{% url 'destination' %}" class="nav-link">Destinations</a></li>
+            <li class="nav-item"><a href="{% url 'experience' %}" class="nav-link active">Experiences</a></li>
+            <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="section experiences">
+    <section id="destinations" class="dest-section fade-up">
+
+        <h2 class="section-title text-center mb-4">Signature Experiences</h2>
+        
+
+        <div class="dest-grid">
+
+            <!-- SAFARI -->
+            <div class="dest-card fade-card">
+                    <h3 >Maasai Mara</h3>
+                    <img src="{% static 'images/safari.jpg' %}" alt="Luxury Safari">
+                        <h3>Luxury Safaris 🦁</h3>
+                        <p>Private game drives and premium lodges across iconic parks.</p>
+                    </div>
+
+
+
+
+            <!-- BEACH -->
+             <div class="dest-card fade-card delay-1">
+                    <h3>Zanzibar</h3>
+                    <img src="{% static 'images/beach.jpg' %}" alt="Beach Escape">
+                        <h3>Beach Escapes 🏖️</h3>
+                        <p>Luxury beachfront resorts with crystal-clear waters.</p>
+
+            </div>
+
+
+            <!-- GORILLA -->
+            <div class="dest-card fade-card delay-2">
+                    <h3>Bwindi Forest</h3>
+                    <img src="{% static 'images/gorilla.jpg' %}" alt="Gorilla Trekking">
+                        <h3>Gorilla Trekking 🦍</h3>
+                        <p>A once-in-a-lifetime encounter in misty rainforests.</p>
+                    </div>
+
+
+
+            <!-- CULTURE -->
+            <div class="dest-card fade-card delay-3">
+                    <h3>Kenya & Uganda</h3>
+                    <img src="{% static 'images/culture.jpg' %}" alt="Cultural Tours">
+                        <h3>Cultural Discovery 🏛️</h3>
+                        <p>Authentic traditions, dances, and heritage tours.</p>
+                    </div>
+
+
+
+            <!-- ADVENTURE -->
+            <div class="dest-card fade-card delay-4">
+                    <h3>Mt. Kenya</h3>
+                    <img src="{% static 'images/adventure.jpg' %}" alt="Adventure Trails">
+                        <h3>Adventure Trails ⛰️</h3>
+                        <p>Mountain hikes, forest trails, and adrenaline escapes.</p>
+
+            </div>
+
+
+            <!-- BOAT SAFARI -->
+            <div class="dest-card fade-card delay-5">
+              <h3>River Nile</h3>
+                    <img src="{% static 'images/boat.jpg' %}" alt="Boat Safari">
+                        <h3>Lake & River Safaris 🚤</h3>
+                        <p>Relaxing cruises with hippos, birds, and sunsets.</p>
+            </div>
+
+
+        </div>
+    </div>
+</section>
+</section>
+<!-- ================= FOOTER ================= -->
+<footer class="fade-up">
+    <p>© 2025 Discover East Africa — Luxury Beyond Boundaries</p>
+</footer>
+</body>
+</html>

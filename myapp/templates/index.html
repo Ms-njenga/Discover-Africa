@@ -1,0 +1,128 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover East Africa</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'Css/style.css' %}">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<header class="border-bottom">
+    <nav class="container d-flex justify-content-between align-items-center py-3">
+        <h1 class="m-0">Discover East Africa</h1>
+
+        <ul class="nav">
+            <li class="nav-item">
+                <a href="{% url 'index' %}" class="nav-link active">Home</a>
+            </li>
+            <li class="nav-item">
+                <a href="{% url 'about' %}" class="nav-link">About Us</a>
+            </li>
+            <li class="nav-item">
+                <a href="{% url 'destination' %}" class="nav-link">Destinations</a>
+            </li>
+            <li class="nav-item">
+                <a href="{% url 'experience' %}" class="nav-link">Experiences</a>
+            </li>
+            <li class="nav-item">
+                <a href="{% url 'contact' %}" class="nav-link">Contact</a>
+            </li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================= HERO CAROUSEL ================= -->
+<section class="hero-wrapper">
+
+    <div id="heroCarousel"
+         class="carousel slide carousel-fade hero-carousel"
+         data-bs-ride="carousel"
+         data-bs-interval="4500">
+
+        <div class="carousel-inner">
+
+            <div class="carousel-item active">
+                <img src="{% static 'images/hero.jpg' %}" class="d-block w-100" alt="Kenya">
+            </div>
+
+            <div class="carousel-item">
+                <img src="{% static 'images/hero_2.jpg' %}" class="d-block w-100" alt="Tanzania">
+            </div>
+
+            <div class="carousel-item">
+                <img src="{% static 'images/hero_3.jpg' %}" class="d-block w-100" alt="Zanzibar">
+            </div>
+
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+
+        <!-- Hero Overlay Content -->
+        <div class="hero-content text-center">
+            <h2>Luxury Beyond Boundaries</h2>
+            <p>
+                Explore East Africa’s most breathtaking destinations —
+                where untamed nature meets refined elegance.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= EXPERIENCES ================= -->
+<section class="py-5 text-center fade-up">
+    <div class="container">
+        <h2 class="section-title mb-4">Signature Experiences</h2>
+
+        <ul class="list-unstyled fs-5">
+            <li>🌍 Luxury Safaris</li>
+            <li>🏖️ Beachfront Escapes</li>
+            <li>🏛️ Cultural Discovery Tours</li>
+            <li>⛰️ Mountain & Forest Adventures</li>
+        </ul>
+    </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section class="py-5 fade-up">
+    <div class="container text-center">
+        <h2 class="section-title mb-4">About Us</h2>
+
+        <p class="mx-auto" style="max-width: 720px;">
+            At <strong>Discover East Africa</strong>, we curate immersive luxury journeys
+            across Kenya, Tanzania, Uganda, Rwanda, and beyond —
+            delivering unforgettable experiences wrapped in comfort and elegance.
+        </p>
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="py-4 text-center">
+    <p class="m-0">© 2025 Discover East Africa — Luxury Beyond Boundaries</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

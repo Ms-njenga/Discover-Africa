@@ -1,0 +1,310 @@
+/* ===============================
+DISCOVER EAST AFRICA – MASTER CSS
+Clean • Luxury • Responsive
+================================= */
+
+:root {
+--dark: #0e0e0e;
+--dark-soft: #151515;
+--gold: #c9a44c;
+--gold-soft: #e0c36b;
+--light: #f5f5f5;
+--muted: #b5b5b5;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+body {
+font-family: 'Poppins', 'Segoe UI', sans-serif;
+background-color: var(--dark);
+color: var(--light);
+line-height: 1.7;
+}
+
+img {
+max-width: 100%;
+display: block;
+}
+
+/* ===============================
+LINKS & TEXT
+================================= */
+a {
+color: var(--light);
+text-decoration: none;
+}
+
+a:hover {
+color: var(--gold);
+}
+
+h1, h2, h3 {
+font-weight: 600;
+letter-spacing: 0.5px;
+}
+
+.section-title {
+font-size: 2rem;
+margin-bottom: 1.5rem;
+color: var(--gold);
+}
+
+/* ===============================
+NAVBAR
+================================= */
+header {
+background: rgba(0,0,0,0.85);
+position: sticky;
+top: 0;
+z-index: 999;
+}
+
+.nav-link {
+color: var(--light) !important;
+margin-left: 1rem;
+font-weight: 500;
+}
+
+.nav-link.active {
+color: var(--gold) !important;
+}
+
+/* ===============================
+HERO / CAROUSEL
+================================= */
+.hero-wrapper {
+position: relative;
+}
+
+.hero-carousel {
+height: 70vh;
+}
+
+.hero-carousel .carousel-item img {
+height: 70vh;
+object-fit: cover;
+}
+
+.hero-carousel::before {
+content: '';
+position: absolute;
+inset: 0;
+background: rgba(0,0,0,0.55);
+z-index: 1;
+}
+
+.hero-content {
+position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+z-index: 2;
+max-width: 700px;
+}
+
+.hero-content h2 {
+font-size: 3rem;
+color: var(--gold);
+}
+
+.hero-content p {
+font-size: 1.1rem;
+color: var(--light);
+}
+
+/* ===============================
+DESTINATIONS
+================================= */
+.dest-section {
+padding: 5rem 1rem;
+text-align: center;
+}
+
+.dest-grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 2rem;
+margin-top: 3rem;
+}
+
+.dest-card {
+background: var(--dark-soft);
+border-radius: 14px;
+overflow: hidden;
+padding-bottom: 1.5rem;
+transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.dest-card:hover {
+transform: translateY(-8px);
+box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.dest-card img {
+height: 220px;
+object-fit: cover;
+}
+
+.exp-body {
+padding: 1rem 1.5rem;
+text-align: left;
+}
+
+.dest-card h3 {
+margin-top: 1rem;
+color: var(--gold);
+}
+
+.dest-card ul {
+list-style: none;
+padding: 0 1.5rem;
+}
+
+.dest-card li {
+color: var(--muted);
+margin-top: 0.5rem;
+}
+
+/* ===============================
+PACKAGES
+================================= */
+.packages-section {
+background: #111;
+padding: 5rem 1rem;
+text-align: center;
+}
+
+.pricing-wrapper {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+gap: 2rem;
+margin-top: 3rem;
+}
+
+.package {
+background: var(--dark-soft);
+padding: 2rem;
+border-radius: 16px;
+transition: transform 0.4s ease;
+}
+
+.package:hover {
+transform: translateY(-10px);
+}
+
+.package.featured {
+border: 2px solid var(--gold);
+}
+
+.package h3 {
+color: var(--gold);
+}
+
+.price {
+font-size: 1.3rem;
+margin: 1rem 0;
+}
+
+.package ul {
+list-style: none;
+padding: 0;
+}
+
+.package li {
+color: var(--muted);
+margin: 0.4rem 0;
+}
+
+.package .btn {
+margin-top: 1.2rem;
+background: var(--gold);
+color: #000;
+padding: 0.6rem 1.6rem;
+border-radius: 30px;
+}
+
+/* ===============================
+CONTACT PAGE
+================================= */
+.contact-section {
+padding: 5rem 1rem;
+max-width: 800px;
+margin: auto;
+}
+
+.contact-form {
+display: flex;
+flex-direction: column;
+gap: 1rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+background: #111;
+border: 1px solid #333;
+color: var(--light);
+padding: 0.8rem;
+border-radius: 6px;
+}
+
+.submit-btn {
+background: var(--gold);
+color: #000;
+border: none;
+padding: 0.7rem;
+border-radius: 30px;
+font-weight: 600;
+}
+
+/* ===============================
+FOOTER
+================================= */
+footer {
+background: #0a0a0a;
+padding: 1.5rem;
+text-align: center;
+color: var(--muted);
+}
+
+/* ===============================
+ANIMATIONS
+================================= */
+.fade-up {
+animation: fadeUp 1s ease both;
+}
+
+.fade-card {
+animation: fadeCard 1s ease both;
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+.delay-3 { animation-delay: 0.6s; }
+
+@keyframes fadeUp {
+from { opacity: 0; transform: translateY(40px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeCard {
+from { opacity: 0; transform: scale(0.95); }
+to { opacity: 1; transform: scale(1); }
+}
+
+/* ===============================
+MOBILE FIXES
+================================= */
+@media (max-width: 768px) {
+.hero-carousel,
+.hero-carousel .carousel-item img {
+height: 55vh;
+}
+
+.hero-content h2 {
+font-size: 2rem;
+}
+}

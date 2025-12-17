@@ -1,0 +1,155 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover East Africa</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="{% static 'Css/style.css' %}">
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+<header>
+    <nav class="container d-flex justify-content-between align-items-center py-3">
+        <h1>Discover East Africa</h1>
+        <ul class="nav">
+            <li class="nav-item"><a href="{% url 'index' %}" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="{% url 'destination' %}" class="nav-link active">Destinations</a></li>
+            <li class="nav-item"><a href="{% url 'experience' %}" class="nav-link">Experiences</a></li>
+            <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- ================= DESTINATIONS ================= -->
+<section id="destinations" class="dest-section fade-up">
+    <h2>Our Featured Destinations</h2>
+
+    <div class="dest-grid">
+
+        <div class="dest-card fade-card">
+            <img src="{% static 'images/Kenya.jpg' %}" alt="Kenya">
+            <h3>Kenya</h3>
+            <ul>
+                <li>Maasai Mara – Safari Luxury Retreat</li>
+                <li>Diani Beach – Oceanfront Elegance</li>
+                <li>Nairobi – Culture & Modern Lifestyle</li>
+            </ul>
+        </div>
+
+        <div class="dest-card fade-card delay-1">
+            <img src="{% static 'images/Tanzania.jpg' %}" alt="Tanzania">
+            <h3>Tanzania</h3>
+            <ul>
+                <li>Zanzibar – Exotic Beach Paradise</li>
+                <li>Serengeti – Classic African Wilderness</li>
+                <li>Arusha – Gateway to Adventure</li>
+            </ul>
+        </div>
+
+        <div class="dest-card fade-card delay-2">
+            <img src="{% static 'images/Uganda.jpg' %}" alt="Uganda">
+            <h3>Uganda</h3>
+            <ul>
+                <li>Bwindi Forest – Gorilla Trekking</li>
+                <li>Kampala – Vibrant City Life</li>
+                <li>Murchison Falls – River & Nature Tours</li>
+            </ul>
+        </div>
+
+        <div class="dest-card fade-card delay-3">
+            <img src="{% static 'images/Rwanda.jpg' %}" alt="Rwanda">
+            <h3>Rwanda</h3>
+            <ul>
+                <li>Kigali – Modern & Clean Luxury</li>
+                <li>Volcanoes National Park</li>
+                <li>Gisenyi – Lake Kivu Escapes</li>
+            </ul>
+        </div>
+
+        <!-- NEW COUNTRY -->
+        <div class="dest-card fade-card delay-4">
+            <img src="{% static 'images/Ethiopia.jpg' %}" alt="Ethiopia">
+            <h3>Ethiopia</h3>
+            <ul>
+                <li>Lalibela – Rock-Hewn Churches</li>
+                <li>Addis Ababa – Cultural Capital</li>
+                <li>Simien Mountains – Scenic Highlands</li>
+            </ul>
+        </div>
+
+        <!-- NEW COUNTRY -->
+        <div class="dest-card fade-card delay-5">
+            <img src="{% static 'images/Burundi.jpg' %}" alt="Burundi">
+            <h3>Burundi</h3>
+            <ul>
+                <li>Lake Tanganyika – Tranquil Beaches</li>
+                <li>Bujumbura – Lakeside City Life</li>
+                <li>Kibira National Park – Forest Adventures</li>
+            </ul>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= PACKAGES ================= -->
+<section id="packages" class="packages-section fade-up">
+    <h2>Luxury Pricing Packages</h2>
+
+    <div class="pricing-wrapper">
+
+        <div class="package fade-card">
+            <h3>Bronze Escape</h3>
+            <p class="price">KES 20,000 — 35,000</p>
+            <ul>
+                <li>2–3 Day Experience</li>
+                <li>Standard Accommodation</li>
+                <li>Local Transport</li>
+                <li>Guided Tour</li>
+            </ul>
+            <a href="#" class="btn">Choose Package</a>
+        </div>
+
+        <div class="package featured fade-card delay-1">
+            <h3>Gold Luxury</h3>
+            <p class="price">KES 45,000 — 80,000</p>
+            <ul>
+                <li>3–5 Day Premium Experience</li>
+                <li>Private Transport</li>
+                <li>Luxury Accommodation</li>
+                <li>Exclusive Safari / Island Tour</li>
+            </ul>
+            <a href="#" class="btn">Choose Package</a>
+        </div>
+
+        <div class="package fade-card delay-2">
+            <h3>Platinum Elite</h3>
+            <p class="price">KES 100,000+</p>
+            <ul>
+                <li>5–7 Day VIP Experience</li>
+                <li>5-Star Lodges / Resorts</li>
+                <li>Private Transfers</li>
+                <li>Custom VIP Luxury Activities</li>
+            </ul>
+            <a href="#" class="btn">Choose Package</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="fade-up">
+    <p>© 2025 Discover East Africa — Luxury Beyond Boundaries</p>
+</footer>
+
+</body>
+</html>

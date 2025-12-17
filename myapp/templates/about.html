@@ -1,0 +1,65 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover East Africa</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'Css/style.css' %}">
+
+</head>
+<body>
+
+<header>
+    <nav class="container d-flex justify-content-between align-items-center py-3">
+        <h1>Discover East Africa</h1>
+        <ul class="nav">
+            <li class="nav-item"><a href="{% url 'index' %}" class="nav-link">Home</a></li>
+            <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">About Us</a></li>
+            <li class="nav-item"><a href="{% url 'destination' %}" class="nav-link">Destinations</a></li>
+            <li class="nav-item"><a href="{% url 'experience' %}" class="nav-link active">Experiences</a></li>
+            <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="about-section container">
+    <h2 class="section-title">Who We Are</h2>
+
+    <p>
+        At <strong>Discover East Africa</strong>, we specialize in crafting luxury travel experiences across Kenya,
+        Tanzania, Uganda, and Rwanda. With a passion for elegance and authentic adventure, our team curates journeys
+        that feel effortless, exclusive, and unforgettable.
+    </p>
+
+    <p>
+        Whether you dream of wildlife safaris, white-sand beaches, cultural tours, or mountain adventures, we bring
+        together comfort, style, and world-class service to create the perfect getaway.
+    </p>
+
+    <div class="about-grid">
+        <div class="about-box">
+            <h3>🌍 Our Mission</h3>
+            <p>To redefine luxury travel across East Africa through premium experiences and exceptional service.</p>
+        </div>
+
+        <div class="about-box">
+            <h3>✨ Our Promise</h3>
+            <p>We deliver personalized journeys that exceed expectations — every time.</p>
+        </div>
+
+        <div class="about-box">
+            <h3>🏆 Why Choose Us</h3>
+            <p>Exclusive destinations, expert guides, premium comfort, and unmatched attention to detail.</p>
+        </div>
+    </div>
+
+</section>
+<!-- FOOTER -->
+<footer class="text-center py-3">
+    <p>© 2025 Discover East Africa — Travel Beyond Ordinary ✈️</p>
+</footer>
+</body>
+</html>
